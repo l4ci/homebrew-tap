@@ -5,21 +5,21 @@
 class Rota < Formula
   desc "Plan, ship and run parallel rounds with AI coding agents"
   homepage "https://github.com/l4ci/rota"
-  version "0.42.0"
+  version "0.43.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/l4ci/rota/releases/download/v0.42.0/rota_0.42.0_darwin_amd64.tar.gz"
-      sha256 "667cfd8b63450583753d8db08a4caa9a8950ed6e6a9687acaf4ad6798b822df3"
+      url "https://github.com/l4ci/rota/releases/download/v0.43.0/rota_0.43.0_darwin_amd64.tar.gz"
+      sha256 "a31017a3025e486038d94f6f64455bc8d4517ed17b7a51c008337579235e95b6"
 
       define_method(:install) do
         bin.install "rota"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/l4ci/rota/releases/download/v0.42.0/rota_0.42.0_darwin_arm64.tar.gz"
-      sha256 "856a0b8bf8e00d5c00e39f4f2037e8331cb169376bfbd1737c934e927c6f4e59"
+      url "https://github.com/l4ci/rota/releases/download/v0.43.0/rota_0.43.0_darwin_arm64.tar.gz"
+      sha256 "5bac316784abbd45dc6028c40c60051bfb4e08ab235e5647b4bab898ee9951e3"
 
       define_method(:install) do
         bin.install "rota"
@@ -29,15 +29,15 @@ class Rota < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/l4ci/rota/releases/download/v0.42.0/rota_0.42.0_linux_amd64.tar.gz"
-      sha256 "519cb4b3f273f5b42e2ea7bbdc8a555f3ed408a2c139030c5bb7e7337aeafb13"
+      url "https://github.com/l4ci/rota/releases/download/v0.43.0/rota_0.43.0_linux_amd64.tar.gz"
+      sha256 "55776ad743cee96c3ce0477c06adf465e47fafa05ca3ddaf8565400236cd609a"
       define_method(:install) do
         bin.install "rota"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/l4ci/rota/releases/download/v0.42.0/rota_0.42.0_linux_arm64.tar.gz"
-      sha256 "655ee0e963f32e7bb25c8de30c9437498f02faa315726a9ff2c0158e38f4ec67"
+      url "https://github.com/l4ci/rota/releases/download/v0.43.0/rota_0.43.0_linux_arm64.tar.gz"
+      sha256 "825ab07eab5c251fa674c5dd98a8cd7cad74c252f85ccb86232af564b2c33ed9"
       define_method(:install) do
         bin.install "rota"
       end
